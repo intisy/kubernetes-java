@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "from": "906aba10bd6f03f2f1e340f8060bd012fedbc3036b6df6026fd5618628057dcf",
+  "jobs": {
+    "readme": {
+      "run": [
+        ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","intisy/kubernetes-java","--output","README.md"]
+      ],
+      "writes": [
+        "README.md"
+      ],
+      "minutes": 10,
+      "tools": {
+        "node": "24.23.0"
+      }
+    }
+  }
+}
